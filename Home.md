@@ -4,3 +4,8 @@ En este proyecto se construirá una máquina de control numérico por computador
 ![Diagrama en bloques ](https://github.com/matiassambrizzi/cnc-embebidos/blob/master/Doc/Img/dbloques.png "Diagrama en bloques")
 
 En la imagen se pueden observar los 3 motores paso a paso, uno por cada eje de movimiento, con sus respectivos drivers, los sensores de fin de carrera para los motores y el módulo WiFi.
+
+### Propósito del proyecto
+Con este proyecto se quiere comprender el funcionamiento básico de una máquina de control numérico por computadora. Por eso, construirá y se implementará el software de control de la misma. Luego se intentará escalar el diseño a una impresora 3D.
+
+
