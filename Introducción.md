@@ -10,5 +10,5 @@ En la imagen se pueden observar los 3 motores paso a paso, uno por cada eje de m
 Con este proyecto se quiere comprender el funcionamiento básico de una máquina de control numérico por computadora. Por eso, se construirá una y se implementará el software de control. Luego se intentará escalar el diseño a una impresora 3D.
 
 ### Firmware
-En el proyecto se trabajará con el [firmware-v3](https://github.com/ciaa/firmware_v3), que contiene varias librerías que facilitan la programación de la _EDU-CIAA_.
+En el proyecto se trabajará con el framework [firmware-v3](https://github.com/ciaa/firmware_v3), que contiene varias librerías que facilitan la programación de la _EDU-CIAA_.
 
