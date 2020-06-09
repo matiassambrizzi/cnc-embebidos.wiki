@@ -1,7 +1,7 @@
 ### Indice
 
 - [Introducción](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Introducci%C3%B3n)
-- [Estructura]()
+- Estructura
     - [Diseño](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Dise%C3%B1o)
 - [Motores](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Motores)
     - [Drivers]()
