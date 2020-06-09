@@ -1,6 +1,7 @@
 ## TODO: Lista de materiales
 
-#### TODO cambiar cosas
+#### Lista de Materiales
+A continuación se muestra la lista de materiales del proyecto. Esta incluye, tipo de material, cantidad, link de posible vendedor y precio.
 
 | Material                            | Cantidad | Precio Unitario [$] | Total [$] | Link         | Opción 2     | Opcion 3     | Estado |
 |-------------------------------------|----------|---------------------|-----------|--------------|--------------|--------------|--------|
