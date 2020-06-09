@@ -13,7 +13,7 @@ A continuación se muestra la lista de materiales del proyecto. Esta incluye, ti
 
 [Scs8uu]:https://articulo.mercadolibre.com.ar/MLA-852733554-scs8uu-soporte-para-rodamientos-lm8uu-x-4-imp-3d-local-_JM#position=9&type=item&tracking_id=845aaf03-b967-4670-8349-c079840cd073
 
-#### Tuercas 
+#### Tuercas TODO
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         |
 |---------------------------|----------|---------------------|-----------|--------------|
