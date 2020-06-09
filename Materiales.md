@@ -13,15 +13,22 @@ A continuación se muestra la lista de materiales del proyecto. Esta incluye, ti
 
 [Scs8uu]:https://articulo.mercadolibre.com.ar/MLA-852733554-scs8uu-soporte-para-rodamientos-lm8uu-x-4-imp-3d-local-_JM#position=9&type=item&tracking_id=845aaf03-b967-4670-8349-c079840cd073
 
-#### Tuercas TODO
+#### Tuercas y Tornillos
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         |
 |---------------------------|----------|---------------------|-----------|--------------|
 | Tuerca Hexagonal M3       | 1        | 79                  | 79        | [M3]         |
 | Tuerca Trapezoidal 8m     | 2        | 500                 | 1000      | [TM8]        |
+| Tuerca Martillo           | TODO     | 44                  | -         | [TMartillo]  |
+| Tornillos M5              | TODO     | .                   | -         | TODO         |
+| Tornillos M3              | TODO     | .                   | -         | TODO         |
+
+OBS:
+[Tornillos M5](https://articulo.mercadolibre.com.ar/MLA-858948800-tornillos-bulones-allen-m5-x-25-pack-x-15-unidades-129-_JM#position=17&type=item&tracking_id=97605657-1226-462d-9e54-e0584dc80d47)
 
 [M3]: https://articulo.mercadolibre.com.ar/MLA-685036150-tuercas-metrica-m3-electronica-pack-x-200-unidades-metricas-_JM?quantity=1#position=4&type=item&tracking_id=43ff8c6d-83c9-4f8f-bf5d-4d6775e2fbd3
 [TM8]: https://articulo.mercadolibre.com.ar/MLA-776006245-tuerca-varilla-acme-trapezoidal-tornillo-thsl-8mm-acme-prusa-_JM?quantity=1#position=2&type=item&tracking_id=842ef767-ba61-41d6-a84c-af4548050ba7
+[TMartillo]: https://articulo.mercadolibre.com.ar/MLA-746571161-tuerca-t-martillo-perfil-2020-m3-m4-m5-tslot-bosch-vslot-cnc-_JM?quantity=1#position=9&type=item&tracking_id=a2abef4a-60cb-4148-b9f9-ef6abd38b1d4
 
 #### Estructura
 
