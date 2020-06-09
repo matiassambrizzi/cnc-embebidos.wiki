@@ -3,8 +3,15 @@ Para el control de los motores se eligió el driver [DRV8825](http://www.ti.com/
 
 #### Configuración de corriente
 
-De la [hoja de datos]((http://www.ti.com/lit/ds/symlink/drv8825.pdf)) se obtuvo la fórmula para limitar la corriente de los motores.  
+De la [hoja de datos]((http://www.ti.com/lit/ds/symlink/drv8825.pdf)) se obtuvo la fórmula para limitar la corriente de los motores siempre y cuando se trabaja en full-step, si el modo se cambia entonces esta ecuación no será válida.  
 
 > I = Vref / (5*Rsense)  
 
 En este caso se está trabajando con el siguiente [módulo](https://reprapworld.com/datasheets/datasheet%20drv8825.pdf) del driver DRV8825. Este viene con una resistencia de sensado de 0.1 Ohms, y Vref ajustable. En general se trabajara con corrientes que ronden los 2 Amps.
+
+##### Otras configuraciónes
+- Decays modes, modos de descarga de los inductores:
+   - Slow decay: LOW LOGIC
+   - Fast Decay: HIGH LOGIC
+   - Mixed Mode: PIN OPEN
+- Full step: Se Los 3 pin de modo a 0v
