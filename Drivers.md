@@ -3,6 +3,8 @@ Para el control de los motores se eligió el driver [DRV8825](http://www.ti.com/
 
 ![Modulo](https://github.com/matiassambrizzi/cnc-embebidos/blob/master/Doc/Img/drv8825_dirver.jpeg)
 
+El modulo cuenta con los pines de _step_ y _dir_, que se encargan de los pasos y la dirección de giro respectivamente. En principio, la idea es utilizar el PWM de la _EDU-CIAA_ para comandar los pasos de los motores y contar los pasos de cada uno en alguna interrupción. 
+
 #### Configuración de corriente
 
 De la [hoja de datos]((http://www.ti.com/lit/ds/symlink/drv8825.pdf)) se obtuvo la fórmula para limitar la corriente de los motores siempre y cuando se trabaja en full-step, si el modo se cambia entonces esta ecuación no será válida.  
