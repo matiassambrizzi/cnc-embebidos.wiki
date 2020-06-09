@@ -1,6 +1,8 @@
 ### Drivers de los motores paso a paso
 Para el control de los motores se eligió el driver [DRV8825](http://www.ti.com/lit/ds/symlink/drv8825.pdf). Este driver es uno tipo _Chopper drive circuit_, tiene la particularidad de controlar la corriente de los motores utilizando una señal PWM de tensión.  Este tiene posibilidad de microstepping. Los puente H que lo integran están hecho con transistores N-MOS, maneja hasta 2.5A con disipador. Los pines de _modo_ te permiten ajustar la resolución de paso, puede ser desde full-step hasta 1/32 micro-step. Tiene una función de sleep para bajo consumo. 
 
+![Modulo](https://github.com/matiassambrizzi/cnc-embebidos/blob/master/Doc/Img/drv8825_dirver.jpeg)
+
 #### Configuración de corriente
 
 De la [hoja de datos]((http://www.ti.com/lit/ds/symlink/drv8825.pdf)) se obtuvo la fórmula para limitar la corriente de los motores siempre y cuando se trabaja en full-step, si el modo se cambia entonces esta ecuación no será válida.  
