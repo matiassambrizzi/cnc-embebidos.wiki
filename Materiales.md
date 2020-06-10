@@ -27,7 +27,8 @@ OBS: Estos dos soportes los vende el mismo fabricante de impresiones
 | Tornillos M3              | TODO     | .                   | -         | TODO         |
 
 OBS:
-Un posible tornillo puede ser [Tornillos M5](https://articulo.mercadolibre.com.ar/MLA-858948800-tornillos-bulones-allen-m5-x-25-pack-x-15-unidades-129-_JM#position=17&type=item&tracking_id=97605657-1226-462d-9e54-e0584dc80d47), hay que definir el largo de los tornillos.
+ - Un posible tornillo puede ser [Tornillos M5](https://articulo.mercadolibre.com.ar/MLA-858948800-tornillos-bulones-allen-m5-x-25-pack-x-15-unidades-129-_JM#position=17&type=item&tracking_id=97605657-1226-462d-9e54-e0584dc80d47), hay que definir el largo de los tornillos.
+- La tuerca trapezoidal tambien hay que evitarla de alguna forma
 
 [M3]: https://articulo.mercadolibre.com.ar/MLA-685036150-tuercas-metrica-m3-electronica-pack-x-200-unidades-metricas-_JM?quantity=1#position=4&type=item&tracking_id=43ff8c6d-83c9-4f8f-bf5d-4d6775e2fbd3
 [TM8]: https://articulo.mercadolibre.com.ar/MLA-776006245-tuerca-varilla-acme-trapezoidal-tornillo-thsl-8mm-acme-prusa-_JM?quantity=1#position=2&type=item&tracking_id=842ef767-ba61-41d6-a84c-af4548050ba7
@@ -43,9 +44,11 @@ Un posible tornillo puede ser [Tornillos M5](https://articulo.mercadolibre.com.a
 | Acople Flexible 5mm a 8mm | 2        | 150                 | 300       | [Acople]       | 
 | Escuadra perfil 2020      | 4        | 150                 | 300       | [Escuadra2020] | 
 
-OBS: La poles lisa es cara, ver como se puede reemplazar
+OBS: 
+- La poleas lisa es cara, ver como se puede reemplazar
+- Por ahora estoy pensando en usar 4 [perfiles 2040] de 400mm y 3 perfiles 2020 de 400mm
 
-
+[perfiles 2040]: https://articulo.mercadolibre.com.ar/MLA-792359571-perfil-aluminio-tipo-bosch-2040-1-m-impresora-3d-cnc-_JM?quantity=1#position=2&type=item&tracking_id=eea0e3b9-0fb4-4d12-a1a1-af6388a00965
 [Escuadra2020]: https://articulo.mercadolibre.com.ar/MLA-739531517-escuadra-perfil-aluminio-2020-impresora-3d-core-bosch-angulo-_JM?quantity=1#position=6&type=item&tracking_id=73bd8b27-e708-43ce-9eda-cf3fe4c742ae
 [PoleDientes]: https://articulo.mercadolibre.com.ar/MLA-616081922-polea-gt2-20-dientes-printalot-_JM?quantity=1#position=1&type=item&tracking_id=a528a777-f400-4028-97e2-76d7fbe97ac4
 [PoleLisa]: https://articulo.mercadolibre.com.ar/MLA-711729607-polea-tensora-gt2-lisa-eje-3mm-_JM?quantity=1#position=1&type=item&tracking_id=930e02de-dd83-4c33-9e94-da2732789a20
