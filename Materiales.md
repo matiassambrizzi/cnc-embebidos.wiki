@@ -81,6 +81,14 @@ OBS:
 |---------------------------|----------|---------------------|-----------|--------------|--------|
 | Correa GT2 x metro        | 2        | 225                 | 450       | Mercadolibre | Si     |
 
+#### Componentes Electrónicos
+
+| Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         |
+|---------------------------|----------|---------------------|-----------|--------------|
+| Capacitores 100uF         |   10     | 225                 | 450       | -  |
+
+OBS:
+ - Los capacitores de 100uF son para los drivers de los motores paso a paso. 
 #### Otros
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
