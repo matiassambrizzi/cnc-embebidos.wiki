@@ -4,14 +4,17 @@ A continuación se muestra la lista de materiales del proyecto. Esta incluye, ti
 
 #### Soportes
 
-| Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | 
-|---------------------------|----------|---------------------|-----------|--------------|
-| Soporte SK8               | 4        | 80                  | 320       | [sk8]        | 
-| Soporte Scs8uu            | 4        | 300                 | 300       | [Scs8uu]     | 
+| Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link            | 
+|---------------------------|----------|---------------------|-----------|-----------------|
+| Soporte SK8               | 4        | 80                  | 320       | [sk8]           | 
+| Soporte Scs8uu            | 4        | 300                 | 300       | [Scs8uu]        | 
+| Soporte Motor Nema 17     | -        | ...                 | ---       | [Soporte Motor] |
 
-[sk8]:https://articulo.mercadolibre.com.ar/MLA-823793468-soporte-sk8-varilla-8mm-agarre-barra-local-bits3d-_JM?quantity=1#position=13&type=item&tracking_id=3f0aff9e-0256-4cbd-acdd-9bf2c2837a85
+OBS: Estos dos soportes los vende el mismo fabricante de impresiones
 
-[Scs8uu]:https://articulo.mercadolibre.com.ar/MLA-852733554-scs8uu-soporte-para-rodamientos-lm8uu-x-4-imp-3d-local-_JM#position=9&type=item&tracking_id=845aaf03-b967-4670-8349-c079840cd073
+[sk8]: https://articulo.mercadolibre.com.ar/MLA-823793468-soporte-sk8-varilla-8mm-agarre-barra-local-bits3d-_JM?quantity=1#position=13&type=item&tracking_id=3f0aff9e-0256-4cbd-acdd-9bf2c2837a85
+[Scs8uu]: https://articulo.mercadolibre.com.ar/MLA-852733554-scs8uu-soporte-para-rodamientos-lm8uu-x-4-imp-3d-local-_JM#position=9&type=item&tracking_id=845aaf03-b967-4670-8349-c079840cd073
+[Soporte Motor]: https://articulo.mercadolibre.com.ar/MLA-858143544-soporte-nema-17-motor-paso-cnc-3d-x1-_JM?quantity=1#position=4&type=item&tracking_id=f4cc6354-564c-41db-a5cf-4a839d7d6d5e
 
 #### Tuercas y Tornillos
 
@@ -19,12 +22,12 @@ A continuación se muestra la lista de materiales del proyecto. Esta incluye, ti
 |---------------------------|----------|---------------------|-----------|--------------|
 | Tuerca Hexagonal M3       | 1        | 79                  | 79        | [M3]         |
 | Tuerca Trapezoidal 8m     | 2        | 500                 | 1000      | [TM8]        |
-| Tuerca Martillo           | TODO     | 44                  | -         | [TMartillo]  |
+| Tuerca Martillo M5        | TODO     | 44                  | -         | [TMartillo]  |
 | Tornillos M5              | TODO     | .                   | -         | TODO         |
 | Tornillos M3              | TODO     | .                   | -         | TODO         |
 
 OBS:
-[Tornillos M5](https://articulo.mercadolibre.com.ar/MLA-858948800-tornillos-bulones-allen-m5-x-25-pack-x-15-unidades-129-_JM#position=17&type=item&tracking_id=97605657-1226-462d-9e54-e0584dc80d47)
+Un posible tornillo puede ser [Tornillos M5](https://articulo.mercadolibre.com.ar/MLA-858948800-tornillos-bulones-allen-m5-x-25-pack-x-15-unidades-129-_JM#position=17&type=item&tracking_id=97605657-1226-462d-9e54-e0584dc80d47), hay que definir el largo de los tornillos.
 
 [M3]: https://articulo.mercadolibre.com.ar/MLA-685036150-tuercas-metrica-m3-electronica-pack-x-200-unidades-metricas-_JM?quantity=1#position=4&type=item&tracking_id=43ff8c6d-83c9-4f8f-bf5d-4d6775e2fbd3
 [TM8]: https://articulo.mercadolibre.com.ar/MLA-776006245-tuerca-varilla-acme-trapezoidal-tornillo-thsl-8mm-acme-prusa-_JM?quantity=1#position=2&type=item&tracking_id=842ef767-ba61-41d6-a84c-af4548050ba7
@@ -32,13 +35,21 @@ OBS:
 
 #### Estructura
 
-| Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
-|---------------------------|----------|---------------------|-----------|--------------|--------|
-| Perfil Alumino 20x20      | 1        | 1                   | 1         | Mercadolibre | No     |
-| Escuadra Aluminio         | 8        | 135                 | 1080      | Mercadolibre | No     |
-| Polea gt2                 | 2        | 130                 | 260       | Mercadolibre | No     |
-| Polea Lisa GT2            | 2        | 400                 | 800       | Mercadolibre | No     |
-| Acople Flexible 5mm a 8mm | 2        | 150                 | 300       | Mercadolibre | Si     |
+| Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         |
+|---------------------------|----------|---------------------|-----------|--------------|
+| Perfil Alumino 20x20      | 1        | 1                   | 1         |  | 
+| Polea gt2                 | 2        | 189                 | -         | [PoleDientes]  | 
+| Polea Lisa GT2            | 2        | 400                 | 800       | [PoleLisa]     | 
+| Acople Flexible 5mm a 8mm | 2        | 150                 | 300       | [Acople]       | 
+| Escuadra perfil 2020      | 4        | 150                 | 300       | [Escuadra2020] | 
+
+OBS: La poles lisa es cara, ver como se puede reemplazar
+
+
+[Escuadra2020]: https://articulo.mercadolibre.com.ar/MLA-739531517-escuadra-perfil-aluminio-2020-impresora-3d-core-bosch-angulo-_JM?quantity=1#position=6&type=item&tracking_id=73bd8b27-e708-43ce-9eda-cf3fe4c742ae
+[PoleDientes]: https://articulo.mercadolibre.com.ar/MLA-616081922-polea-gt2-20-dientes-printalot-_JM?quantity=1#position=1&type=item&tracking_id=a528a777-f400-4028-97e2-76d7fbe97ac4
+[PoleLisa]: https://articulo.mercadolibre.com.ar/MLA-711729607-polea-tensora-gt2-lisa-eje-3mm-_JM?quantity=1#position=1&type=item&tracking_id=930e02de-dd83-4c33-9e94-da2732789a20
+[Acople]: https://articulo.mercadolibre.com.ar/MLA-842445745-acople-flexible-aluminio-5mm-a-m8-nema-impresora-3d-prusa-i3-_JM?quantity=1#position=2&type=item&tracking_id=77458b97-718b-4b78-8935-0c46f984895f
 
 #### Varillas
 
