@@ -47,6 +47,7 @@ OBS:
 OBS: 
 - La poleas lisa es cara, ver como se puede reemplazar
 - Por ahora estoy pensando en usar 4 [perfiles 2040] de 400mm y 3 perfiles 2020 de 400mm
+   - Me pasaron un presupuesto de $ 3700
 
 [perfiles 2040]: https://articulo.mercadolibre.com.ar/MLA-792359571-perfil-aluminio-tipo-bosch-2040-1-m-impresora-3d-cnc-_JM?quantity=1#position=2&type=item&tracking_id=eea0e3b9-0fb4-4d12-a1a1-af6388a00965
 [Escuadra2020]: https://articulo.mercadolibre.com.ar/MLA-739531517-escuadra-perfil-aluminio-2020-impresora-3d-core-bosch-angulo-_JM?quantity=1#position=6&type=item&tracking_id=73bd8b27-e708-43ce-9eda-cf3fe4c742ae
