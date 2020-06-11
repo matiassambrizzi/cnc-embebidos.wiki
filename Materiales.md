@@ -48,7 +48,9 @@ OBS:
 - La poleas lisa es cara, ver como se puede reemplazar
 - Por ahora estoy pensando en usar 4 [perfiles 2040] de 400mm y 3 perfiles 2020 de 400mm
    - Me pasaron un presupuesto de $ 3700
-- [Plancha] de aluminio para hacer escuadras, 1m 50mmx2mm; será suficiente?
+- [Plancha] de aluminio para hacer escuadras, 1m 50mmx2mm; la idea es imitar [este modelo](https://articulo.mercadolibre.com.ar/MLA-792139191-escuadra-aluminio-externa-union-para-perfil-bosch-cnc-3d-_JM?quantity=1#reco_item_pos=3&reco_backend=navigation&reco_backend_type=function&reco_client=home_navigation-recommendations&reco_id=1dd383f2-9942-476e-9fcb-9c5dc0884bb2&c_id=/home/navigation-recommendations/element&c_element_order=4&c_uid=735dc29d-0fe5-4cc6-8646-714f07e41e67)
+  - Aca hay un [video](https://www.youtube.com/watch?v=1Wu8sPOxIQ8&feature=youtu.be) donde hacen la misma escuadra
+
 
 [Plancha]: https://perfilesdealuminio.net/producto/planchuela-de-aluminio/175
 [perfiles 2040]: https://articulo.mercadolibre.com.ar/MLA-792359571-perfil-aluminio-tipo-bosch-2040-1-m-impresora-3d-cnc-_JM?quantity=1#position=2&type=item&tracking_id=eea0e3b9-0fb4-4d12-a1a1-af6388a00965
