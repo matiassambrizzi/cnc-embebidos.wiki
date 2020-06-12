@@ -45,14 +45,15 @@ OBS:
 | Polea gt2                 | 2        | 189                 | -         | [PoleDientes]  | 
 | Polea Lisa GT2            | 2        | 400                 | 800       | [PoleLisa]     | 
 | Acople Flexible 5mm a 8mm | 2        | 150                 | 300       | [Acople]       | 
-| Escuadra perfil 2020      | 4        | 150                 | 300       | [Escuadra2020] | 
+| Plancha de alumnio 50x2mm | 1m       | 375                 | 375       | [Plancha]      | 
 
 OBS: 
 - La poleas lisa es cara, ver como se puede reemplazar
 - Por ahora estoy pensando en usar 4 [perfiles 2040] de 400mm y 3 perfiles 2020 de 400mm
-   - Me pasaron un presupuesto de $ 3700
+   - Finalmente me salio $3100
 - [Plancha] de aluminio para hacer escuadras, 1m 50mmx2mm; la idea es imitar [este modelo](https://articulo.mercadolibre.com.ar/MLA-792139191-escuadra-aluminio-externa-union-para-perfil-bosch-cnc-3d-_JM?quantity=1#reco_item_pos=3&reco_backend=navigation&reco_backend_type=function&reco_client=home_navigation-recommendations&reco_id=1dd383f2-9942-476e-9fcb-9c5dc0884bb2&c_id=/home/navigation-recommendations/element&c_element_order=4&c_uid=735dc29d-0fe5-4cc6-8646-714f07e41e67)
-  - Aca hay un [video](https://www.youtube.com/watch?v=1Wu8sPOxIQ8&feature=youtu.be) donde hacen la misma escuadra
+     - Aca hay un [video](https://www.youtube.com/watch?v=1Wu8sPOxIQ8&feature=youtu.be) donde hacen la misma escuadra
+     - Finalmente compre esta [Plancha] 1m, dimensiones 50mm x 2mm. 
 
 
 [Plancha]: https://perfilesdealuminio.net/producto/planchuela-de-aluminio/175
@@ -107,3 +108,22 @@ OBS:
 | Arduino + Ramps + Drivers | 1        | 2800                | 2800      | Mercadolibre | Si     |
 | Hotend                    | 1        | 1100                | 1100      | Mercadolibre | No     |
 | Extrusor MK8              | 1        | 1263                | 1263      | Mercadolibre | No     |
+
+
+
+---
+## Total Gastado
+#### Lista de cosas compradas
+| Componente    | Precio
+|---------------|-------|
+| Motores       | $7500 |
+|Fin de carrera | $450  |
+|Correa GT2 2m  | $400  |
+| Acople flex   | $400  |
+| lm8uu   x10   | $1000 |
+| esp8622       | $683  |
+| Drivers x4    | $1250 |
+| Perfiles Alum | $3100 |
+| Plancha Alum  | $375  |
+| **Total**       | **$15158**|
+
