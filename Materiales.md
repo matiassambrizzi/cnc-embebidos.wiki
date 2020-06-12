@@ -32,7 +32,7 @@ OBS:
 
 [M3]: https://articulo.mercadolibre.com.ar/MLA-685036150-tuercas-metrica-m3-electronica-pack-x-200-unidades-metricas-_JM?quantity=1#position=4&type=item&tracking_id=43ff8c6d-83c9-4f8f-bf5d-4d6775e2fbd3
 [TM8]: https://articulo.mercadolibre.com.ar/MLA-776006245-tuerca-varilla-acme-trapezoidal-tornillo-thsl-8mm-acme-prusa-_JM?quantity=1#position=2&type=item&tracking_id=842ef767-ba61-41d6-a84c-af4548050ba7
-[TMartillo]: https://articulo.mercadolibre.com.ar/MLA-746571161-tuerca-t-martillo-perfil-2020-m3-m4-m5-tslot-bosch-vslot-cnc-_JM?quantity=1#position=9&type=item&tracking_id=a2abef4a-60cb-4148-b9f9-ef6abd38b1d4
+[TMartillo]: https://articulo.mercadolibre.com.ar/MLA-847065215-tuercas-girar-martillo-t-m5-para-perfil-2020-y-2040-x50un-_JM?quantity=1#position=1&type=item&tracking_id=34a0b7cc-3389-40a1-871f-72c8b7abd990
 
 #### Estructura
 
@@ -63,8 +63,11 @@ OBS:
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
 |---------------------------|----------|---------------------|-----------|--------------|--------|
-| Varilla Roscada por metro | 1        | 100                 | 100       | Mercadolibre | No     |
-| Varilla Acero x Metro     | 2        | 416                 | 832       | Mercadolibre | No     |
+| [Varilla Roscada]   8mm   | 1        | 100                 | 100       | Mercadolibre | No     |
+| Varilla Acero 8mm         | 2        | 416                 | 832       | Mercadolibre | No     |
+
+[Varilla Roscada]: https://articulo.mercadolibre.com.ar/MLA-627545326-varilla-roscada-8mm-galvanizada-x-1-metro-de-largo-x-3-unid-_JM?quantity=1#position=1&type=item&tracking_id=2a3c2914-d1ff-4fec-954e-fc0e5cc38acc
+
 
 #### Rodamientos
 
