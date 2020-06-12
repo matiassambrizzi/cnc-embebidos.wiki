@@ -9,8 +9,11 @@ A continuación se muestra la lista de materiales del proyecto. Esta incluye, ti
 | Soporte SK8               | 4        | 80                  | 320       | [sk8]           | 
 | Soporte Scs8uu            | 4        | 300                 | 300       | [Scs8uu]        | 
 | Soporte Motor Nema 17     | -        | ...                 | ---       | [Soporte Motor] |
+| Soporte eje X             | -        | ...                 | ---       |  |
 
-OBS: Estos dos soportes los vende el mismo fabricante de impresiones
+OBS: 
+- Estos dos soportes los vende el mismo fabricante de impresiones
+- El soporte del eje X probablemente lo diseñe y lo manade a imprimir
 
 [sk8]: https://articulo.mercadolibre.com.ar/MLA-823793468-soporte-sk8-varilla-8mm-agarre-barra-local-bits3d-_JM?quantity=1#position=13&type=item&tracking_id=3f0aff9e-0256-4cbd-acdd-9bf2c2837a85
 [Scs8uu]: https://articulo.mercadolibre.com.ar/MLA-852733554-scs8uu-soporte-para-rodamientos-lm8uu-x-4-imp-3d-local-_JM#position=9&type=item&tracking_id=845aaf03-b967-4670-8349-c079840cd073
