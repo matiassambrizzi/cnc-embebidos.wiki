@@ -11,4 +11,5 @@
    - [RTOS](https://github.com/matiassambrizzi/cnc-embebidos/wiki/RTOS)
 - [Motores](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Motores)
     - [Drivers](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Drivers)
+        -[Configuración](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Configuraci%C3%B3n-Drivers)
 - [Materiales](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Materiales) .TODO
