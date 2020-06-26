@@ -18,4 +18,4 @@ Indice
 - [Materiales](https://github.com/matiassambrizzi/cnc-embebidos/wiki/Materiales) .TODO
 
 ---
-[1]:(https://github.com/matiassambrizzi/cnc-embebidos/wiki/Introducci%C3%B3n)
+[1]:https://github.com/matiassambrizzi/cnc-embebidos/wiki/Introducci%C3%B3n
