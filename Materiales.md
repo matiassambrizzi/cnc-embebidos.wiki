@@ -68,10 +68,10 @@ OBS:
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
 |---------------------------|----------|---------------------|-----------|--------------|--------|
 | [Varilla Roscada]   8mm   | 1        | 100                 | 100       | Mercadolibre | No     |
-| Varilla Acero 8mm         | 2        | 416                 | 832       | Mercadolibre | No     |
+| Varilla Acero 8mm         | 2        | 416                 | 832       | [Mercadolibre][1] | No     |
 
 [Varilla Roscada]: https://articulo.mercadolibre.com.ar/MLA-627545326-varilla-roscada-8mm-galvanizada-x-1-metro-de-largo-x-3-unid-_JM?quantity=1#position=1&type=item&tracking_id=2a3c2914-d1ff-4fec-954e-fc0e5cc38acc
-
+[1]:(https://articulo.mercadolibre.com.ar/MLA-803214819-varilla-8-mm-impresora-3d-rectificada-nuevas-_JM?quantity=1#position=6&type=item&tracking_id=5363d903-7758-4fff-912f-3d37b4957803)
 
 #### Rodamientos
 
