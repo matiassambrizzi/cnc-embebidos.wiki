@@ -1,8 +1,10 @@
-## Lista de Materiales
+Lista de Materiales
+===================
 
-A continuación se muestra la lista de materiales del proyecto. Esta incluye, tipo de material, cantidad, link de posible vendedor y precio.
+> A continuación se muestra la lista de materiales del proyecto. Esta incluye, tipo de material, cantidad, link de posible vendedor y precio.
 
-#### Soportes
+Soportes
+--------
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link            | 
 |---------------------------|----------|---------------------|-----------|-----------------|
@@ -19,7 +21,8 @@ OBS:
 [Scs8uu]: https://articulo.mercadolibre.com.ar/MLA-852733554-scs8uu-soporte-para-rodamientos-lm8uu-x-4-imp-3d-local-_JM#position=9&type=item&tracking_id=845aaf03-b967-4670-8349-c079840cd073
 [Soporte Motor]: https://articulo.mercadolibre.com.ar/MLA-858143544-soporte-nema-17-motor-paso-cnc-3d-x1-_JM?quantity=1#position=4&type=item&tracking_id=f4cc6354-564c-41db-a5cf-4a839d7d6d5e
 
-#### Tuercas y Tornillos
+Tuercas y Tornillos
+-------------------
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         |
 |---------------------------|----------|---------------------|-----------|--------------|
@@ -37,7 +40,9 @@ OBS:
 [TM8]: https://articulo.mercadolibre.com.ar/MLA-776006245-tuerca-varilla-acme-trapezoidal-tornillo-thsl-8mm-acme-prusa-_JM?quantity=1#position=2&type=item&tracking_id=842ef767-ba61-41d6-a84c-af4548050ba7
 [TMartillo]: https://articulo.mercadolibre.com.ar/MLA-847065215-tuercas-girar-martillo-t-m5-para-perfil-2020-y-2040-x50un-_JM?quantity=1#position=1&type=item&tracking_id=34a0b7cc-3389-40a1-871f-72c8b7abd990
 
-#### Estructura
+Estructura
+----------
+
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         |
 |---------------------------|----------|---------------------|-----------|--------------|
@@ -63,7 +68,9 @@ OBS:
 [PoleLisa]: https://articulo.mercadolibre.com.ar/MLA-711729607-polea-tensora-gt2-lisa-eje-3mm-_JM?quantity=1#position=1&type=item&tracking_id=930e02de-dd83-4c33-9e94-da2732789a20
 [Acople]: https://articulo.mercadolibre.com.ar/MLA-842445745-acople-flexible-aluminio-5mm-a-m8-nema-impresora-3d-prusa-i3-_JM?quantity=1#position=2&type=item&tracking_id=77458b97-718b-4b78-8935-0c46f984895f
 
-#### Varillas
+Varillas
+--------
+
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
 |---------------------------|----------|---------------------|-----------|--------------|--------|
@@ -73,26 +80,30 @@ OBS:
 [Varilla Roscada]: https://articulo.mercadolibre.com.ar/MLA-627545326-varilla-roscada-8mm-galvanizada-x-1-metro-de-largo-x-3-unid-_JM?quantity=1#position=1&type=item&tracking_id=2a3c2914-d1ff-4fec-954e-fc0e5cc38acc
 [1]:(https://articulo.mercadolibre.com.ar/MLA-803214819-varilla-8-mm-impresora-3d-rectificada-nuevas-_JM?quantity=1#position=6&type=item&tracking_id=5363d903-7758-4fff-912f-3d37b4957803)
 
-#### Rodamientos
+Rodamientos
+-----------
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
 |---------------------------|----------|---------------------|-----------|--------------|--------|
 | Rodamiento Lineal         | 2        | 70                  | 140       | Mercadolibre | No     |
 | Rodamiento Lineal Lm8uu   | 10       | 146                 | 1460      | Mercadolibre | Si     |
 
-#### Motores
+Motores
+-------
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
 |---------------------------|----------|---------------------|-----------|--------------|--------|
 | Motores Nema 17           | 5        | 1500                | 7500      | Mercadolibre | Si     |
 
-#### Correa
+Correa
+------
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
 |---------------------------|----------|---------------------|-----------|--------------|--------|
 | Correa GT2 x metro        | 2        | 225                 | 450       | Mercadolibre | Si     |
 
-#### Componentes Electrónicos
+Componentes Electrónicos
+------------------------
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         |
 |---------------------------|----------|---------------------|-----------|--------------|
@@ -100,7 +111,9 @@ OBS:
 
 OBS:
  - Los capacitores de 100uF son para los drivers de los motores paso a paso. 
-#### Otros
+
+Otros
+-----
 
 | Material                  | Cantidad | Precio Unitario [$] | Total [$] | Link         | Estado |
 |---------------------------|----------|---------------------|-----------|--------------|--------|
@@ -110,8 +123,11 @@ OBS:
 | Extrusor MK8              | 1        | 1263                | 1263      | Mercadolibre | No     |
 
 ---
-## Total Gastado
-#### Lista de cosas compradas
+Total Gastado
+=============
+Lista de cosas compradas
+------------------------
+
 | Componente    | Precio
 |---------------|-------|
 | Motores       | $7500 |
@@ -134,7 +150,8 @@ OBS:
 COSAS QUE FALTAN
 ----------------
 - Impresiones 3D -> $2000
-- Varillas Lisas 8mm (ESTAS SON CARAS) -> 
+- Varillas Lisas 8mm (ESTAS SON CARAS) -> [VER](https://articulo.mercadolibre.com.ar/MLA-803214819-varilla-8-mm-impresora-3d-rectificada-nuevas-_JM?quantity=1) 
+    - Las varillas que necesito son: 2x440mm para el eje Y. 4x370mm para eje Z y X
 - Poleas Para lsos motores -> 
 
 
