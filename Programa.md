@@ -1,7 +1,6 @@
 Funcionamiento del Programa
 ===========================
 
-
 Tareas que se deben realziar
 ----------------------------
 
@@ -48,6 +47,7 @@ dZ = ...
 Después habrá que realizar el incremento de paso `posX = posX + deltaPaso`, y rotar a cada motor la cantidad de pasos correspondiente.
 
 OBS: Ir actualizando el valor actual y el interpolado.
+Encontre data en [esta página](https://www.marginallyclever.com/2013/08/how-to-build-an-2-axis-arduino-cnc-gcode-interpreter/) y en este [video](https://www.youtube.com/watch?v=BBanpDUTklk)
 
 Movimiento rápido
 -----------------
