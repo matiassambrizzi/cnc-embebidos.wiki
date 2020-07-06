@@ -109,8 +109,6 @@ OBS:
 | Hotend                    | 1        | 1100                | 1100      | Mercadolibre | No     |
 | Extrusor MK8              | 1        | 1263                | 1263      | Mercadolibre | No     |
 
-
-
 ---
 ## Total Gastado
 #### Lista de cosas compradas
@@ -125,5 +123,18 @@ OBS:
 | Drivers x4    | $1250 |
 | Perfiles Alum | $3100 |
 | Plancha Alum  | $375  |
-| **Total**       | **$15158**|
+| Allen M5x10mm | $100  | x20 -> Ferreteria de Barrio
+| Philip M3x20mm| $20   | x5 -> Ferreteria de Barrio
+| V.roscadax1m  | $130  |
+| T.Cuadrdad M5 | $500  | x100
+| Philips M5x8mm| $400  | x100
+| Philips M3x8mm| $400  | x100
+| **Total**       | **$16000**|
+
+COSAS QUE FALTAN
+----------------
+- Impresiones 3D -> $2000
+- Varillas Lisas 8mm (ESTAS SON CARAS) -> 
+- Poleas Para lsos motores -> 
+
 
