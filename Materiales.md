@@ -142,16 +142,18 @@ Lista de cosas compradas
 | Allen M5x10mm | $100  | x20 -> Ferreteria de Barrio
 | Philip M3x20mm| $20   | x5 -> Ferreteria de Barrio
 | V.roscadax1m  | $130  |
+| V.Lisas       | $1600 |
 | T.Cuadrdad M5 | $500  | x100
 | Philips M5x8mm| $400  | x100
 | Philips M3x8mm| $400  | x100
-| **Total**       | **$16000**|
+| **Total**       | **$18308**|
 
 COSAS QUE FALTAN
 ----------------
 - Impresiones 3D -> $2000
 - Varillas Lisas 8mm (ESTAS SON CARAS) -> [VER](https://articulo.mercadolibre.com.ar/MLA-803214819-varilla-8-mm-impresora-3d-rectificada-nuevas-_JM?quantity=1) 
     - Las varillas que necesito son: 2x440mm para el eje Y. 4x370mm para eje Z y X
-- Poleas Para lsos motores -> 
+    - Ya las compre
+- Poleas Para lsos motores -> $$1000 
 
 
