@@ -1,1 +1,6 @@
-### COnfiguración de los drivers, agregar algunas fotos y un tuto de como conectarlo
+Configuración de los drivers
+============================
+
+Para probar los drivers y los motores se realizo la siguiente conexión
+
+

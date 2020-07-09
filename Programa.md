@@ -27,24 +27,27 @@ Para la interpolación lineal se necesita la siguiente información
 
 - Punto Inicial 
 - Punto Final
-- Velocidad a la cual nose queremos mover, i.e, `v`
-- Duración de cada paso, i.e, `delta_t`
 
-Lo primero que hay que calcular son la cantidad de iteraciones que hay que realizar para moverse de un punto *A* a otro punto *B* a velocidad *v* sabiendo que la duración de cada paso en `delta_t`. Está cuenta hay que realizarla para el eje que más pasos tiene que dar.
-
-```C
-movimiento = max(B - A) //Me quedo con el máximo de los tres ejes
-iteraciones = movimiento / (v*delta_t)
+Se calculará la variación en posición para cada eje como
 ```
-
-Luego tengo que calcular cuanto me tengo que mover por cada interación para cada eje
-
-```C
-dX = movimiento / iteraciones
-dY = ...
-dZ = ...
+Dx = Xf - Xi;
+Dy = Yf - Yi;
+Dz = Zf - Zi;
 ```
-Después habrá que realizar el incremento de paso `posX = posX + deltaPaso`, y rotar a cada motor la cantidad de pasos correspondiente.
+Luego se obtiene el máximo delta o pasos `step = max(Dx, Dy, Dz);` y se calculan los incrementos para todos los ejes utilizando esta máximo delta como `Xinc = Dx / step`
+```
+for(i < step) {
+    Xmove(xinc);
+    Ymove(yinc);
+    Zmove(zinc);
+    delay(Velocidad);
+}
+```
+El problema de utilizar este algoritmo es que se trabaja con tipos de datos `float`. Una alternativa a este algoritmo es utilizar el algoritmo de *Bresenham*. Este algoritmo se lo puede pensar como que siempre se incremente el eje X en un paso y nos fijamos si tenemos o no que incrementar Y, hay que encontrar una métrica para tomar la decisión de aumentar Y o no hacerlo.
+
+[VER1](https://www.geeksforgeeks.org/bresenhams-algorithm-for-3-d-line-drawing/)
+[VER2](https://www.youtube.com/watch?v=RGB-wlatStc&t=2259s)
+[VER3](https://www.getsetcg.com/2018/10/bresenham-line-drawing-derivation.html)
 
 OBS: Ir actualizando el valor actual y el interpolado.
 Encontre data en [esta página](https://www.marginallyclever.com/2013/08/how-to-build-an-2-axis-arduino-cnc-gcode-interpreter/) y en este [video](https://www.youtube.com/watch?v=BBanpDUTklk)
