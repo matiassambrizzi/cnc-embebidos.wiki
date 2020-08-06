@@ -4,13 +4,15 @@ Wiki del proyecto CNC
 Indice
 ------
 
+[WIP]
+
 
 - [Introducción][1]
    - [Planificación][2]
-- Estructura .TODO
-    - [Diseño][3] .TODO
+- [Estructura][9]
+    - [Diseño][3]
 - Investigación
-   - [Código G]() .TODO
+   - [Código G]() 
    - [RTOS][4]
 - [Motores][5]
     - [Drivers][6]  
@@ -27,3 +29,4 @@ Indice
 [6]:https://github.com/matiassambrizzi/cnc-embebidos/wiki/Drivers
 [7]:https://github.com/matiassambrizzi/cnc-embebidos/wiki/Configuraci%C3%B3n-Drivers
 [8]:https://github.com/matiassambrizzi/cnc-embebidos/wiki/Materiales
+[9]:https://github.com/matiassambrizzi/cnc-embebidos/wiki/Estructura
